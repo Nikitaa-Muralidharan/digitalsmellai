@@ -1,0 +1,14 @@
+# Digital Smell AI (Electronic Nose Demo)
+
+This project simulates an **Electronic Nose** using synthetic sensor data and a simple machine learning classifier.
+
+## 🔹 Features
+- Generates synthetic sensor readings for odors: **Coffee, Smoke, Perfume**
+- Trains a **Naive Bayes classifier** using scikit-learn
+- Predicts odor type from new sensor inputs
+- Demonstrates how AI can classify smells using sensor data
+
+## ⚡ How to Run
+1. Install dependencies:
+   ```bash
+   pip install numpy scikit-learn
